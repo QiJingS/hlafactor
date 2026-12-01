@@ -270,8 +270,6 @@ This repository includes internal reference tables used by the software, for exa
 
 ## Citation
 
-## Citation
-
 If you use hlafactor in a publication, please cite:
 
 Shen Q, Viard M, Carrington M, Band G, Ansari MA. hlafactor: a tool for multi-layer functional annotation of HLA variation. *Bioinformatics* 2026;42(12):btag845. https://doi.org/10.1093/bioinformatics/btag845
