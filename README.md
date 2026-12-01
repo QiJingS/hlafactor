@@ -270,7 +270,27 @@ This repository includes internal reference tables used by the software, for exa
 
 ## Citation
 
-If you use HLAfactor in a publication, please cite the associated manuscript or software release when available.
+## Citation
+
+If you use hlafactor in a publication, please cite:
+
+Shen Q, Viard M, Carrington M, Band G, Ansari MA. hlafactor: a tool for multi-layer functional annotation of HLA variation. *Bioinformatics* 2026;42(12):btag845. https://doi.org/10.1093/bioinformatics/btag845
+
+```bibtex
+@article{shen2026hlafactor,
+  title     = {hlafactor: a tool for multi-layer functional annotation of HLA variation},
+  author    = {Shen, Qijing and Viard, Mathias and Carrington, Mary and Band, Gavin and Ansari, M. Azim},
+  journal   = {Bioinformatics},
+  volume    = {42},
+  number    = {12},
+  pages     = {btag845},
+  year      = {2026},
+  publisher = {Oxford University Press},
+  doi       = {10.1093/bioinformatics/btag845}
+}
+```
+
+To cite a specific software version, please use the Zenodo archive: https://doi.org/10.5281/zenodo.20647440
 
 ## License
 MIT
